@@ -1,0 +1,12 @@
+CONTAINER ID   IMAGE         COMMAND                  CREATED              STATUS                      PORTS                                     NAMES
+7dcdbd6f02f2   mynginx       "/docker-entrypoint.…"   About a minute ago   Up About a minute           0.0.0.0:8081->80/tcp, [::]:8081->80/tcp   mynginx-lab
+41dce626916d   nginx         "/docker-entrypoint.…"   11 minutes ago       Up 3 minutes                0.0.0.0:8082->80/tcp, [::]:8082->80/tcp   nginx-lab
+3309c0a70a4a   hello-world   "/hello"                 19 minutes ago       Exited (0) 19 minutes ago                                             compassionate_newton
+6f4db3e8a656   mongo:8.0     "docker-entrypoint.s…"   2 weeks ago          Up 2 hours                  127.0.0.1:27017->27017/tcp                mongodb
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest   1e4c05b897a7       25.9kB         9.49kB   U    
+mongo:8.0            d97fea17ccb8       1.29GB          323MB   U    
+mynginx:latest       c0c82392b7cb        241MB         63.9MB   U    
+nginx:latest         6a3df739b631        243MB         66.8MB   U    
+<h1>My Docker App</h1>
+<p>Лавро Наталія</p>
