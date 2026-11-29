@@ -1,0 +1,30 @@
+=== SYSTEM & VERSIONS ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+PHP 8.5.4 (cli) (built: Nov 19 2026 00:22:49) (NTS)
+Copyright (c) The PHP Group
+Built by Ubuntu
+Zend Engine v4.5.4, Copyright (c) Zend Technologies
+    with Zend OPcache v8.5.4, Copyright (c), by Zend Technologies
+Server version: Apache/2.4.66 (Ubuntu)
+Server built:   2026-11-25T23:19:13
+mariadb from 11.8.6-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
+
+=== SERVICES STATUS ===
+apache2: active
+mariadb: active
+
+=== WORDPRESS HTTP CHECK ===
+HTTP/1.1 301 Moved Permanently
+Date: Sun, 29 Nov 2026 21:33:32 GMT
+Server: Apache/2.4.66 (Ubuntu)
+Location: http://localhost/wordpress/
+Content-Type: text/html; charset=iso-8859-1
+
+
+=== ОПИС ВИКОНАННЯ ===
+1. У MariaDB створено базу даних wordpress_db та окремого користувача wp_user@localhost із повними привілеями.
+2. Розгорнуто WordPress у /var/www/html/wordpress із власником www-data та правами 755/644.
+3. Завершено веб-інсталяцію WordPress та перевірено коректне відкриття головної сторінки.
