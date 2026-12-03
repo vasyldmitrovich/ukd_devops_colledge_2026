@@ -1,0 +1,39 @@
+DOCKER PRACTICAL WORK - LEVEL 4
+
+1. Container management:
+   Stopped nginx-level3 using docker stop.
+   Started nginx-level3 using docker start.
+   Checked containers using docker ps -a.
+
+2. Docker images:
+   Checked images using docker images.
+   Images: nginx, hello-world.
+
+3. Another port:
+   Created nginx-level4.
+   Port: 8082:80.
+
+4. Dockerfile:
+   FROM nginx
+   COPY index.html /usr/share/nginx/html/index.html
+
+5. Custom HTML page:
+   My Docker App
+   Student: Tomashchuk Sofiia Tarasivna.
+
+6. Image build:
+   sudo docker build -t mynginx .
+
+7. Container:
+   Name: mynginx-container
+   Image: mynginx
+   Port: 8081:80
+
+8. Verification:
+   curl http://localhost:8081
+   Result: Custom HTML page returned successfully.
+
+Conclusion:
+Containers were managed successfully.
+A custom Dockerfile and image were created.
+The custom nginx page works on port 8081.
