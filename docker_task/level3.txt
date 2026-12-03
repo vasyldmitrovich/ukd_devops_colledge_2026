@@ -1,0 +1,32 @@
+DOCKER PRACTICAL WORK - LEVEL 3
+
+1. Docker installation:
+   Docker version 29.1.3
+
+2. Docker service:
+   Active (running)
+
+3. First container:
+   sudo docker run hello-world
+   Result: Hello from Docker!
+
+4. Nginx container:
+   Container name: nginx-level3
+   Image: nginx
+   Port: 8080:80
+
+5. Container verification:
+   sudo docker ps
+   Status: Up
+
+6. Nginx verification:
+   curl http://localhost:8080
+   Result: Welcome to nginx!
+
+7. All containers:
+   sudo docker ps -a
+
+Conclusion:
+Docker was successfully installed.
+The hello-world container was executed.
+The nginx web server is running on port 8080.
