@@ -1,0 +1,3 @@
+CONTAINER ID   IMAGE            COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+a603a61a2ceb   myapp            "python app.py"          2 minutes ago   Up 2 minutes   0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp   app
+f39f7284b5a6   redis:7-alpine   "docker-entrypoint.s…"   5 minutes ago   Up 5 minutes   6379/tcp                                      db
