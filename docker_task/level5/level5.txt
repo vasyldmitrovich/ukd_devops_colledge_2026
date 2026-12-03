@@ -1,0 +1,57 @@
+DOCKER PRACTICAL WORK - LEVEL 5
+
+1. Dockerfile:
+   FROM python:3.12-slim
+   WORKDIR /app
+   RUN pip install flask psycopg2-binary
+   COPY app.py .
+   CMD ["python", "app.py"]
+
+2. Application:
+   Created a Flask web application.
+   The application connects to PostgreSQL.
+   It inserts records into the visits table.
+
+3. Docker Compose:
+   Created docker-compose.yml.
+   Services: app and db.
+   App port: 5000.
+   Database: PostgreSQL 16.
+
+4. Containers:
+   docker-task-app - Flask application.
+   docker-task-db - PostgreSQL database.
+   Both containers started successfully.
+
+5. Container verification:
+   sudo docker compose ps
+   PostgreSQL status: healthy.
+   Application status: running.
+
+6. Application verification:
+   curl http://localhost:5000
+   Result: PostgreSQL connected.
+   Visit IDs: 1, 2, 3.
+
+7. Logs:
+   sudo docker compose logs
+   Flask started successfully.
+   HTTP requests returned status 200.
+   PostgreSQL is ready to accept connections.
+
+8. Docker Volume:
+   Volume name: level5_postgres_data.
+   Removed and recreated containers.
+   Database records remained available.
+   Verified by receiving visit_id 3.
+
+9. Docker image and container:
+   Image is a template used to create containers.
+   Container is a running or stopped instance of an image.
+
+Conclusion:
+A custom Docker image was built.
+The Flask application and PostgreSQL database work together.
+Docker Compose manages multiple containers.
+A persistent volume stores database data.
+Container logs and application connectivity were verified.
