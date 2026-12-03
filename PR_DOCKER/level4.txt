@@ -1,0 +1,13 @@
+=== DOCKER LEVEL 4 ===
+CONTAINER ID   IMAGE         COMMAND                  CREATED         STATUS                     PORTS                                     NAMES
+00d7ac888c9a   mynginx       "/docker-entrypoint.…"   2 seconds ago   Up 1 second                0.0.0.0:8083->80/tcp, [::]:8083->80/tcp   custom-nginx
+d94d105af3d5   hello-world   "/hello"                 3 minutes ago   Exited (0) 3 minutes ago                                             angry_jepsen
+5836fff5ccde   hello-world   "/hello"                 3 minutes ago   Exited (0) 3 minutes ago                                             vigilant_fermat
+--- IMAGES ---
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest   1e4c05b897a7       25.9kB         9.49kB   U    
+mynginx:latest       7a81ff64192b        241MB         63.9MB   U    
+nginx:latest         6a3df739b631        243MB         66.8MB        
+--- CURL 8083 ---
+<h1>My Docker App</h1>
+<p>Kuznetsov Maksym</p>
