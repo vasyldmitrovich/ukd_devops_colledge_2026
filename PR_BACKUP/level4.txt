@@ -1,6 +1,7 @@
 === LEVEL 4: RSYNC --DELETE & CRON ===
 total 12
-drwxrwxr-x  2 student student 4096 Dec  3 22:24 .
+drwxrwxr-x  2 student student 4096 Dec  3 22:27 .
 drwxr-x--- 11 student student 4096 Dec  3 22:23 ..
--rw-rw-r--  1 student student    6 Dec  3 22:23 app.log
+-rw-rw-r--  1 student student    6 Dec  3 22:27 app.log
+* * * * * rsync -av ~/data/ ~/backup/
 * * * * * rsync -av ~/data/ ~/backup/
