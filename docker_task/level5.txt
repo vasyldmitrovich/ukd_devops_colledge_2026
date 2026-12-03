@@ -1,0 +1,27 @@
+NAME                IMAGE             COMMAND                  SERVICE   CREATED          STATUS          PORTS
+docker_task-app-1   docker_task-app   "python app.py"          app       12 minutes ago   Up 12 minutes   0.0.0.0:8083->5000/tcp, [::]:8083->5000/tcp
+docker_task-db-1    redis:7-alpine    "docker-entrypoint.s…"   db        12 minutes ago   Up 12 minutes   6379/tcp
+app-1  |  * Serving Flask app 'app'
+app-1  |  * Debug mode: off
+db-1   | 1:C 27 Nov 2026 12:29:19.323 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+app-1  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+app-1  |  * Running on all addresses (0.0.0.0)
+app-1  |  * Running on http://127.0.0.1:5000
+app-1  |  * Running on http://172.18.0.3:5000
+app-1  | [33mPress CTRL+C to quit[0m
+db-1   | 1:C 27 Nov 2026 12:29:19.324 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+db-1   | 1:C 27 Nov 2026 12:29:19.324 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+db-1   | 1:C 27 Nov 2026 12:29:19.324 * Configuration loaded
+db-1   | 1:M 27 Nov 2026 12:29:19.325 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+db-1   | 1:M 27 Nov 2026 12:29:19.325 * monotonic clock: POSIX clock_gettime
+db-1   | 1:M 27 Nov 2026 12:29:19.329 * Running mode=standalone, port=6379.
+db-1   | 1:M 27 Nov 2026 12:29:19.331 * Server initialized
+app-1  | 172.18.0.1 - - [27/Nov/2026 12:40:53] "GET / HTTP/1.1" 200 -
+db-1   | 1:M 27 Nov 2026 12:29:19.346 * Creating AOF base file appendonly.aof.1.base.rdb on server start
+db-1   | 1:M 27 Nov 2026 12:29:19.365 * Creating AOF incr file appendonly.aof.1.incr.aof on server start
+db-1   | 1:M 27 Nov 2026 12:29:19.365 * Ready to accept connections tcp
+DRIVER    VOLUME NAME
+local     dcba14048c1bad0f9487d9c1a58619e50dc1e30657607e19194fd36b32e90ec6
+local     docker_task_redis_data
+local     mongodb_data
+<h1>Docker App - Natalia Lavro</h1><p>Visits: 2</p>
