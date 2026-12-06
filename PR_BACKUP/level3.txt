@@ -1,0 +1,10 @@
+=== LEVEL 3: RSYNC ===
+total 16
+drwxrwxr-x  2 student student 4096 Dec  3 22:21 .
+drwxr-x--- 11 student student 4096 Dec  3 22:23 ..
+-rw-rw-r--  1 student student   15 Dec  3 22:27 file1.txt
+-rw-rw-r--  1 student student    6 Dec  3 22:27 file2.txt
+sending incremental file list
+
+sent 102 bytes  received 12 bytes  228.00 bytes/sec
+total size is 21  speedup is 0.18
